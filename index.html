@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>South Brooklyn Cat Sitters · Cat sitting in Coney Island, Brighton Beach, Sheepshead Bay</title>
+<meta name="description" content="Loving in-home cat sitting in Coney Island, Brighton Beach, Sheepshead Bay, Manhattan Beach, Gravesend and Bensonhurst. Мы говорим по-русски.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+<style>
+:root{
+  --teal:#2a9d8f; --teal-dark:#1f6f68; --mint:#d8f3ee;
+  --lav:#b8a9e3; --lav-soft:#efeafb; --peach:#ffcfb3; --peach-soft:#fff1e8;
+  --ink:#2b2840; --muted:#6b6880; --white:#fff; --r:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',system-ui,sans-serif;color:var(--ink);background:#fffdfb;line-height:1.6}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(255,253,251,.88);backdrop-filter:blur(10px);border-bottom:1px solid #f1ecf7}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-weight:700;font-size:1.1rem;text-decoration:none}
+.brand svg{width:38px;height:38px}
+.links{display:flex;gap:22px;font-weight:700;font-size:.95rem}
+.links a{text-decoration:none;color:var(--muted)}
+.links a:hover{color:var(--teal-dark)}
+.right{display:flex;align-items:center;gap:10px}
+.lang{display:flex;background:var(--lav-soft);border-radius:999px;padding:3px}
+.lang button{border:0;background:none;font:inherit;font-weight:800;font-size:.78rem;padding:5px 9px;border-radius:999px;cursor:pointer;color:var(--muted)}
+.lang button.on{background:var(--white);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:13px 24px;font:inherit;font-weight:800;text-decoration:none;cursor:pointer;transition:transform .15s, box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-main{background:var(--teal);color:#fff;box-shadow:0 8px 20px rgba(42,157,143,.3)}
+.btn-soft{background:var(--white);color:var(--ink);box-shadow:0 4px 14px rgba(43,40,64,.08)}
+.btn-sm{padding:9px 16px;font-size:.9rem}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--mint) 0%,var(--lav-soft) 55%,var(--peach-soft) 100%)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:70px;padding-bottom:80px}
+.pill{display:inline-block;background:var(--white);border-radius:999px;padding:7px 16px;font-weight:800;font-size:.88rem;color:var(--teal-dark);box-shadow:0 3px 10px rgba(0,0,0,.05);margin-bottom:20px}
+.hero h1{font-size:clamp(2.3rem,5vw,3.7rem);margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--teal-dark)}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:480px;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-art{position:relative;display:flex;justify-content:center}
+.blob{position:absolute;width:380px;height:380px;border-radius:46% 54% 60% 40%/50% 40% 60% 50%;background:var(--peach);opacity:.7;animation:morph 10s ease-in-out infinite}
+@keyframes morph{50%{border-radius:58% 42% 38% 62%/42% 60% 40% 58%}}
+.hero-art svg{position:relative;width:min(340px,80vw);height:auto}
+.trust{display:flex;flex-wrap:wrap;gap:18px;margin-top:30px;font-weight:700;color:var(--muted);font-size:.92rem}
+.trust span::before{content:"✓ ";color:var(--teal)}
+
+section{padding:84px 0}
+.head{text-align:center;max-width:620px;margin:0 auto 46px}
+.head .k{font-weight:800;color:var(--teal);letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+.head h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin:8px 0 10px}
+.head p{color:var(--muted)}
+
+/* prices */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--white);border-radius:var(--r);padding:30px 26px;box-shadow:0 10px 30px rgba(43,40,64,.07);border:1px solid #f3eff8;position:relative}
+.card.pop{border:2px solid var(--teal)}
+.card .tag{position:absolute;top:-13px;left:26px;background:var(--teal);color:#fff;font-weight:800;font-size:.75rem;padding:4px 12px;border-radius:999px}
+.card h3{font-size:1.3rem;margin-bottom:6px}
+.price{font-family:'Fraunces',serif;font-size:2.7rem;font-weight:700;color:var(--teal-dark)}
+.price small{font-family:'Nunito';font-size:1rem;color:var(--muted);font-weight:600}
+.card ul{list-style:none;margin-top:16px}
+.card li{padding:5px 0;color:var(--muted)}
+.card li::before{content:"🐾 ";font-size:.8rem}
+.addons{margin-top:28px;background:var(--lav-soft);border-radius:var(--r);padding:24px 28px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.addon b{display:block;font-size:1.15rem;color:var(--ink)}
+.addon span{color:var(--muted);font-size:.92rem}
+.note{text-align:center;color:var(--muted);margin-top:18px;font-size:.92rem}
+
+/* steps */
+.steps{background:var(--peach-soft)}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{background:var(--white);border-radius:var(--r);padding:26px 22px;box-shadow:0 6px 20px rgba(43,40,64,.05)}
+.num{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;margin-bottom:14px}
+.step:nth-child(1) .num{background:var(--teal)}
+.step:nth-child(2) .num{background:var(--lav)}
+.step:nth-child(3) .num{background:#f4a582}
+.step:nth-child(4) .num{background:var(--teal-dark)}
+.step h3{font-size:1.1rem;margin-bottom:6px}
+.step p{color:var(--muted);font-size:.95rem}
+
+/* areas */
+.areas{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.area{background:var(--mint);color:var(--teal-dark);font-weight:800;padding:12px 22px;border-radius:999px}
+.area:nth-child(3n+2){background:var(--lav-soft);color:#5b4a9a}
+.area:nth-child(3n){background:var(--peach-soft);color:#b8603a}
+
+/* about */
+.about{background:linear-gradient(160deg,var(--lav-soft),var(--mint))}
+.about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.photo{aspect-ratio:1;border-radius:40% 60% 55% 45%/45% 45% 55% 55%;background:var(--white);display:grid;place-items:center;overflow:hidden;box-shadow:0 20px 40px rgba(43,40,64,.1)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo svg{width:75%}
+.about h2{font-size:2.2rem;margin-bottom:14px}
+.about p{color:var(--muted);margin-bottom:12px;font-size:1.05rem}
+
+/* policies */
+.pol{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pol div{background:var(--white);border:1px solid #f1ecf7;border-radius:var(--r);padding:22px}
+.pol b{display:block;margin-bottom:4px}
+.pol span{color:var(--muted);font-size:.95rem}
+
+/* contact */
+.contact{background:var(--ink);color:#fff;text-align:center}
+.contact h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:10px}
+.contact p{color:#c9c6dc;margin-bottom:30px}
+.ways{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.way{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);color:#fff;text-decoration:none;border-radius:18px;padding:18px 24px;min-width:200px;transition:background .2s}
+.way:hover{background:rgba(255,255,255,.16)}
+.way b{display:block;font-size:1.05rem}
+.way span{color:#c9c6dc;font-size:.9rem}
+footer{background:var(--ink);color:#8f8ca6;text-align:center;padding:0 0 34px;font-size:.88rem}
+
+@media (max-width:900px){
+  .links{display:none}
+  .hero .wrap,.about .wrap{grid-template-columns:1fr}
+  .hero-art{order:-1}
+  .blob{width:280px;height:280px}
+  .cards,.pol{grid-template-columns:1fr}
+  .grid4,.addons{grid-template-columns:1fr 1fr}
+  .photo{max-width:320px;margin:0 auto}
+}
+@media (max-width:520px){
+  .grid4,.addons{grid-template-columns:1fr}
+  .brand span{display:none}
+  section{padding:64px 0}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap nav">
+  <a href="#" class="brand">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#2a9d8f"/><path d="M16 22 L21 10 L27 20 Q32 18 37 20 L43 10 L48 22 Q52 30 48 40 Q42 52 32 52 Q22 52 16 40 Q12 30 16 22Z" fill="#fff"/><circle cx="25" cy="32" r="3" fill="#2b2840"/><circle cx="39" cy="32" r="3" fill="#2b2840"/><path d="M29.5 39 L34.5 39 L32 42Z" fill="#ffb08a"/><circle cx="22" cy="40" r="3" fill="#ffcfb3"/><circle cx="42" cy="40" r="3" fill="#ffcfb3"/></svg>
+    <span>South Brooklyn Cat Sitters</span>
+  </a>
+  <div class="links">
+    <a href="#prices" data-t="navPrices">Prices</a>
+    <a href="#how" data-t="navHow">How it works</a>
+    <a href="#areas" data-t="navAreas">Areas</a>
+    <a href="#about" data-t="navAbout">About</a>
+  </div>
+  <div class="right">
+    <div class="lang">
+      <button data-l="en" class="on">EN</button><button data-l="ru">RU</button><button data-l="uk">UA</button>
+    </div>
+    <a href="#contact" class="btn btn-main btn-sm" data-t="book">Book a visit</a>
+  </div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <div class="pill">💬 Мы говорим по-русски</div>
+    <h1 data-t="h1">Happy cats, <em>worry-free trips.</em></h1>
+    <p class="lead" data-t="lead">Loving, reliable cat care in your own home while you're away. Fresh food, clean litter, playtime, and photo and video updates every visit.</p>
+    <div class="cta">
+      <a href="#contact" class="btn btn-main" data-t="book">Book a visit</a>
+      <a href="#prices" class="btn btn-soft" data-t="seePrices">See prices</a>
+    </div>
+    <div class="trust">
+      <span data-t="t1">Photo &amp; video updates every visit</span>
+      <span data-t="t2">Local to South Brooklyn</span>
+      <span data-t="t3">Gentle with shy &amp; anxious cats</span>
+    </div>
+  </div>
+  <div class="hero-art">
+    <div class="blob"></div>
+    <svg viewBox="0 0 300 300" aria-hidden="true">
+      <ellipse cx="150" cy="262" rx="95" ry="12" fill="#2b2840" opacity=".08"/>
+      <path d="M215 200 Q262 190 250 140 Q246 122 232 128 Q244 150 228 176 Q218 188 205 190Z" fill="#b8a9e3"/>
+      <path d="M90 255 Q70 180 110 150 L190 150 Q230 180 210 255Z" fill="#b8a9e3"/>
+      <ellipse cx="150" cy="215" rx="38" ry="40" fill="#efeafb"/>
+      <path d="M92 110 L96 52 L128 86 Q150 80 172 86 L204 52 L208 110 Q216 150 182 166 Q150 178 118 166 Q84 150 92 110Z" fill="#b8a9e3"/>
+      <path d="M103 64 L106 95 L120 84Z" fill="#ffcfb3"/><path d="M197 64 L194 95 L180 84Z" fill="#ffcfb3"/>
+      <path d="M118 118 Q126 110 134 118" stroke="#2b2840" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M166 118 Q174 110 182 118" stroke="#2b2840" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M144 130 L156 130 L150 137Z" fill="#f4a582"/>
+      <path d="M150 137 Q143 146 136 141 M150 137 Q157 146 164 141" stroke="#2b2840" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <circle cx="116" cy="138" r="9" fill="#ffcfb3" opacity=".8"/><circle cx="184" cy="138" r="9" fill="#ffcfb3" opacity=".8"/>
+      <path d="M100 132 L72 126 M100 140 L72 144 M200 132 L228 126 M200 140 L228 144" stroke="#2b2840" stroke-width="2.5" stroke-linecap="round" opacity=".6"/>
+      <path d="M120 162 Q150 176 180 162 L176 176 Q150 186 124 176Z" fill="#2a9d8f"/>
+      <circle cx="150" cy="182" r="8" fill="#ffd36e"/>
+      <g fill="#2a9d8f" opacity=".85"><circle cx="40" cy="70" r="7"/><circle cx="30" cy="58" r="3.5"/><circle cx="40" cy="54" r="3.5"/><circle cx="50" cy="58" r="3.5"/></g>
+      <g fill="#f4a582" opacity=".9"><circle cx="262" cy="230" r="7"/><circle cx="252" cy="218" r="3.5"/><circle cx="262" cy="214" r="3.5"/><circle cx="272" cy="218" r="3.5"/></g>
+      <path d="M255 60 l5 10 10 5 -10 5 -5 10 -5 -10 -10 -5 10 -5z" fill="#ffd36e"/>
+    </svg>
+  </div>
+</div></header>
+
+<section id="prices"><div class="wrap">
+  <div class="head">
+    <div class="k" data-t="pk">Prices</div>
+    <h2 data-t="ph">Simple, honest pricing</h2>
+    <p data-t="pp">Every visit includes fresh food and water, a clean litter box, attention and play, and a photo and video update for you.</p>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h3 data-t="c1">Quick visit</h3>
+      <div class="price">$25 <small data-t="c1s">/ 30 min</small></div>
+      <ul><li data-t="c1a">Feeding &amp; fresh water</li><li data-t="c1b">Litter box cleaning</li><li data-t="c1c">Interaction &amp; attention</li><li data-t="c1d">Photo &amp; video update</li></ul>
+    </div>
+    <div class="card pop">
+      <span class="tag" data-t="popular">Most popular</span>
+      <h3 data-t="c2">Long visit</h3>
+      <div class="price">$40 <small data-t="c2s">/ 1 hour</small></div>
+      <ul><li data-t="c2a">Everything in a quick visit</li><li data-t="c2b">Brushing &amp; playtime</li><li data-t="c2c">Perfect for very shy or social cats</li></ul>
+    </div>
+    <div class="card">
+      <h3 data-t="c3">Full day</h3>
+      <div class="price">$150 <small data-t="c3s">/ day</small></div>
+      <ul><li data-t="c3a">Two 3-hour visits</li><li data-t="c3b">Company for cats who hate being alone</li><li data-t="c3c">Extra hours $25/hour</li></ul>
+    </div>
+  </div>
+  <div class="addons">
+    <div class="addon"><b>+$10</b><span data-t="a1">per visit, each extra cat</span></div>
+    <div class="addon"><b>+$5</b><span data-t="a2">per visit, oral meds or asthma inhaler</span></div>
+    <div class="addon"><b>$25</b><span data-t="a3">nail trim</span></div>
+    <div class="addon"><b data-t="free">Free</b><span data-t="a4">bring in mail, water plants, switch lights</span></div>
+  </div>
+  <p class="note" data-t="pnote">No holiday fees. No last-minute fees.</p>
+</div></section>
+
+<section id="how" class="steps"><div class="wrap">
+  <div class="head">
+    <div class="k" data-t="hk">How it works</div>
+    <h2 data-t="hh">Booking is easy</h2>
+  </div>
+  <div class="grid4">
+    <div class="step"><div class="num">1</div><h3 data-t="s1">Say hi</h3><p data-t="s1p">Free meet-and-greet at your home, or just send me a video of your cat and your place.</p></div>
+    <div class="step"><div class="num">2</div><h3 data-t="s2">Book &amp; pay</h3><p data-t="s2p">Pick your dates and visits. Payment is made upfront by Zelle, Venmo or Cash App.</p></div>
+    <div class="step"><div class="num">3</div><h3 data-t="s3">Key handoff</h3><p data-t="s3p">Hand me the key in person, or leave it somewhere safe for me.</p></div>
+    <div class="step"><div class="num">4</div><h3 data-t="s4">Relax</h3><p data-t="s4p">Enjoy your trip. You get photos, videos and notes after every visit.</p></div>
+  </div>
+</div></section>
+
+<section id="areas"><div class="wrap">
+  <div class="head">
+    <div class="k" data-t="ak">Where I work</div>
+    <h2 data-t="ah">Serving South Brooklyn</h2>
+  </div>
+  <div class="areas">
+    <span class="area">Coney Island</span><span class="area">Brighton Beach</span><span class="area">Sheepshead Bay</span>
+    <span class="area">Manhattan Beach</span><span class="area">Gravesend</span><span class="area">Bensonhurst</span>
+  </div>
+</div></section>
+
+<section id="about" class="about"><div class="wrap">
+  <div class="photo">
+    <!-- Replace this SVG with: <img src="me.jpg" alt="Tatyana with her cats"> -->
+    <svg viewBox="0 0 200 200" aria-hidden="true">
+      <circle cx="100" cy="100" r="96" fill="#d8f3ee"/>
+      <path d="M50 150 Q48 100 78 88 L122 88 Q152 100 150 150Z" fill="#ffcfb3"/>
+      <path d="M62 82 L64 44 L84 64 Q100 60 116 64 L136 44 L138 82 Q142 108 120 118 Q100 126 80 118 Q58 108 62 82Z" fill="#ffcfb3"/>
+      <circle cx="86" cy="88" r="4.5" fill="#2b2840"/><circle cx="114" cy="88" r="4.5" fill="#2b2840"/>
+      <path d="M96 98 L104 98 L100 103Z" fill="#f4a582"/>
+      <path d="M140 60 q8 -14 20 -6 q12 8 2 22 l-22 22 l-22 -22 q-10 -14 2 -22 q12 -8 20 6z" fill="#b8a9e3" opacity=".9" transform="translate(10 -20) scale(.6)"/>
+    </svg>
+  </div>
+  <div>
+    <h2 data-t="abh">Hi, I'm Tatyana!</h2>
+    <p data-t="ab1">I'm a lifelong cat lover and your neighbor here in South Brooklyn. I have experience with shy and anxious cats. I always give them gentle attention and follow their routine carefully, so they feel safe and comfortable while you're away.</p>
+    <p data-t="ab2">I can give oral medications and asthma inhalers. I speak English, Russian and Ukrainian, and I send photos and videos every visit so you never have to wonder how your cat is doing.</p>
+    <a href="#contact" class="btn btn-main" data-t="book">Book a visit</a>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><div class="k" data-t="polk">Good to know</div><h2 data-t="polh">Booking policies</h2></div>
+  <div class="pol">
+    <div><b data-t="p1">3-visit minimum</b><span data-t="p1p">Each booking is at least 3 visits within 3 days in a row.</span></div>
+    <div><b data-t="p2">Paid upfront</b><span data-t="p2p">Full payment before the first visit. Payments are non-refundable.</span></div>
+    <div><b data-t="p3">Cats only</b><span data-t="p3p">I specialize in cats, so your cat gets my full attention.</span></div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2 data-t="ch">Going away? Let's talk.</h2>
+  <p data-t="cp">Message me with your dates, your neighborhood and how many cats you have.</p>
+  <div class="ways">
+    <a class="way" href="tel:+1PHONE"><b data-t="call">Call or text</b><span>PHONE</span></a>
+    <a class="way" href="https://wa.me/1PHONE"><b>WhatsApp</b><span data-t="wa">Message me</span></a>
+    <a class="way" href="mailto:hello@brooklyncat.org"><b>Email</b><span>hello@brooklyncat.org</span></a>
+  </div>
+</div></section>
+<footer>© 2027 South Brooklyn Cat Sitters · brooklyncat.org</footer>
+
+<script>
+const T={
+ru:{navPrices:"Цены",navHow:"Как это работает",navAreas:"Районы",navAbout:"Обо мне",book:"Записаться",
+h1:"Счастливые коты, <em>спокойные поездки.</em>",lead:"Заботливый и надёжный уход за вашей кошкой у вас дома, пока вас нет. Свежая еда, чистый лоток, игры, фото и видео после каждого визита.",
+seePrices:"Смотреть цены",t1:"Фото и видео после каждого визита",t2:"Рядом, в Южном Бруклине",t3:"Бережно с пугливыми кошками",
+pk:"Цены",ph:"Простые и честные цены",pp:"Каждый визит включает свежую еду и воду, чистый лоток, внимание и игры, а также фото- и видеоотчёт для вас.",
+c1:"Короткий визит",c1s:"/ 30 мин",c1a:"Кормление и свежая вода",c1b:"Уборка лотка",c1c:"Общение и внимание",c1d:"Фото- и видеоотчёт",
+popular:"Популярное",c2:"Длинный визит",c2s:"/ 1 час",c2a:"Всё из короткого визита",c2b:"Вычёсывание и игры",c2c:"Идеально для очень пугливых или общительных кошек",
+c3:"Весь день",c3s:"/ день",c3a:"Два визита по 3 часа",c3b:"Компания для кошек, которые скучают",c3c:"Доп. часы $25/час",
+a1:"за визит, каждая доп. кошка",a2:"за визит, таблетки или ингалятор от астмы",a3:"стрижка когтей",free:"Бесплатно",a4:"забрать почту, полить цветы, включить свет",
+pnote:"Без доплат за праздники и срочность.",
+hk:"Как это работает",hh:"Записаться легко",s1:"Знакомство",s1p:"Бесплатная встреча у вас дома или просто пришлите видео кошки и квартиры.",
+s2:"Бронь и оплата",s2p:"Выберите даты и визиты. Оплата заранее через Zelle, Venmo или Cash App.",
+s3:"Ключи",s3p:"Передайте ключ лично или оставьте его в надёжном месте.",s4:"Отдыхайте",s4p:"Наслаждайтесь поездкой. После каждого визита — фото, видео и заметки.",
+ak:"Где я работаю",ah:"Южный Бруклин",abh:"Привет, я Татьяна!",
+ab1:"Я обожаю кошек и живу здесь, в Южном Бруклине. У меня есть опыт с пугливыми и тревожными кошками. Я всегда отношусь к ним бережно и внимательно соблюдаю их режим, чтобы они чувствовали себя спокойно и комфортно, пока вас нет.",
+ab2:"Могу давать таблетки и ингалятор от астмы. Говорю по-английски, по-русски и по-украински и присылаю фото и видео после каждого визита, чтобы вы не волновались.",
+polk:"Полезно знать",polh:"Условия",p1:"Минимум 3 визита",p1p:"Каждая бронь — минимум 3 визита в течение 3 дней подряд.",
+p2:"Оплата заранее",p2p:"Полная оплата до первого визита. Оплата не возвращается.",p3:"Только кошки",p3p:"Я работаю только с кошками, поэтому всё внимание — вашей.",
+ch:"Уезжаете? Напишите мне.",cp:"Напишите даты, район и сколько у вас кошек.",call:"Звонок или SMS",wa:"Написать"},
+uk:{navPrices:"Ціни",navHow:"Як це працює",navAreas:"Райони",navAbout:"Про мене",book:"Записатися",
+h1:"Щасливі коти, <em>спокійні подорожі.</em>",lead:"Турботливий і надійний догляд за вашою кішкою у вас вдома, поки вас немає. Свіжа їжа, чистий лоток, ігри, фото та відео після кожного візиту.",
+seePrices:"Дивитися ціни",t1:"Фото та відео після кожного візиту",t2:"Поруч, у Південному Брукліні",t3:"Дбайливо з полохливими кішками",
+pk:"Ціни",ph:"Прості й чесні ціни",pp:"Кожен візит включає свіжу їжу та воду, чистий лоток, увагу та ігри, а також фото- і відеозвіт для вас.",
+c1:"Короткий візит",c1s:"/ 30 хв",c1a:"Годування і свіжа вода",c1b:"Прибирання лотка",c1c:"Спілкування й увага",c1d:"Фото- і відеозвіт",
+popular:"Популярне",c2:"Довгий візит",c2s:"/ 1 година",c2a:"Усе з короткого візиту",c2b:"Вичісування та ігри",c2c:"Ідеально для дуже полохливих або товариських кішок",
+c3:"Увесь день",c3s:"/ день",c3a:"Два візити по 3 години",c3b:"Компанія для кішок, які сумують",c3c:"Дод. години $25/год",
+a1:"за візит, кожна дод. кішка",a2:"за візит, таблетки або інгалятор від астми",a3:"підстригання кігтів",free:"Безкоштовно",a4:"забрати пошту, полити квіти, увімкнути світло",
+pnote:"Без доплат за свята і терміновість.",
+hk:"Як це працює",hh:"Записатися легко",s1:"Знайомство",s1p:"Безкоштовна зустріч у вас вдома або просто надішліть відео кішки та квартири.",
+s2:"Бронь і оплата",s2p:"Оберіть дати та візити. Оплата наперед через Zelle, Venmo або Cash App.",
+s3:"Ключі",s3p:"Передайте ключ особисто або залиште його в надійному місці.",s4:"Відпочивайте",s4p:"Насолоджуйтеся подорожжю. Після кожного візиту — фото, відео та нотатки.",
+ak:"Де я працюю",ah:"Південний Бруклін",abh:"Привіт, я Тетяна!",
+ab1:"Я обожнюю кішок і живу тут, у Південному Брукліні. Маю досвід із полохливими та тривожними кішками. Я завжди ставлюся до них дбайливо й уважно дотримуюся їхнього режиму, щоб вони почувалися спокійно й комфортно, поки вас немає.",
+ab2:"Можу давати таблетки та інгалятор від астми. Розмовляю англійською, російською та українською і надсилаю фото та відео після кожного візиту, щоб ви не хвилювалися.",
+polk:"Корисно знати",polh:"Умови",p1:"Мінімум 3 візити",p1p:"Кожна бронь — мінімум 3 візити протягом 3 днів поспіль.",
+p2:"Оплата наперед",p2p:"Повна оплата до першого візиту. Оплата не повертається.",p3:"Лише кішки",p3p:"Я працюю лише з кішками, тож уся увага — вашій.",
+ch:"Їдете? Напишіть мені.",cp:"Напишіть дати, район і скільки у вас кішок.",call:"Дзвінок або SMS",wa:"Написати"}
+};
+const EN={};document.querySelectorAll('[data-t]').forEach(e=>{EN[e.dataset.t]??=e.innerHTML});T.en=EN;
+function setLang(l){
+  document.querySelectorAll('[data-t]').forEach(e=>{const v=T[l][e.dataset.t];if(v)e.innerHTML=v});
+  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+  document.documentElement.lang=l;
+  try{localStorage.setItem('lang',l)}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+try{const s=localStorage.getItem('lang');if(s&&T[s])setLang(s)}catch(e){}
+</script>
+</body>
+</html>
